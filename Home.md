@@ -17,3 +17,9 @@ RootCtl is the master of a view called [views/main.html](views/main.html). In th
 This is the basic structure of the app. See, pretty basic!
 
 There are also some other things in there like services and filters, which you should know pretty well if you know angular. If not, there is plenty of guides online with how to use filters and services.
+
+## Database
+
+The collections, options and url parameters are stored in [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API), and thus persisted to the browser's storage. I've tried to make it a bit simpler than the raw IndexedDB API, look at [js/services/db.js](https://github.com/esphen/RESTED/blob/master/data/js/services/db.js). It has three collections, `collections`, `variables` and `options`, and they all have get, add, set and delete.
+
+For an example of IndexedDB, see [js/services/collection.js](https://github.com/esphen/RESTED/blob/master/data/js/services/collection.js).
