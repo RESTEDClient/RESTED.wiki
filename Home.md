@@ -1,4 +1,4 @@
-# How the app works
+# How the app works (<2.0.0)
 
 ![The layout of the app](https://raw.githubusercontent.com/esphen/RESTED/next/doc/layout_of_app.png)
 
