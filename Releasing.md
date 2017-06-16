@@ -8,6 +8,7 @@ This is a checklist for releasing a new version of the extension.
 - `git tag X.Y.Z`
 - `git push --tags origin next`
 - Make PR in github (https://github.com/esphen/RESTED/compare/master...next)
+- Write changelog in PR
 - Close corresponding milestone in github
 - `yarn run build; pass gpg_keys/RESTED\ private\ key | ./scripts/build.sh`
 - `mv RESTED.* ~`
@@ -17,3 +18,5 @@ This is a checklist for releasing a new version of the extension.
 - Verify the AMO validation report does not have any new stuff in it
 - Upload to google and opera
 - Merge the PR
+- Make release based on tag
+- Upload files to release
