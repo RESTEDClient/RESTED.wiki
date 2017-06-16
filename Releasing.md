@@ -8,6 +8,7 @@ This is a checklist for releasing a new version of the extension.
 - `git tag X.Y.Z`
 - `git push --tags origin next`
 - Make PR in github (https://github.com/esphen/RESTED/compare/master...next)
+- Close corresponding milestone in github
 - `yarn run build; pass gpg_keys/RESTED\ private\ key | ./scripts/build.sh`
 - `mv RESTED.* ~`
 - `scripts/build-source-archive.sh`
