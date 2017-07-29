@@ -16,7 +16,8 @@ This is a checklist for releasing a new version of the extension.
 - Test the xpi in firefox for sanity
 - Go to https://addons.mozilla.org and upload both the xpi and the sources
 - Verify the AMO validation report does not have any new stuff in it
-- Upload to google and opera
+- Upload to google: https://chrome.google.com/webstore/developer/dashboard?hl=no
+- Upload to Opera: https://addons.opera.com/developer/
 - Merge the PR
 - Make release based on tag
 - Upload files to release
