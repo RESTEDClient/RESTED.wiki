@@ -3,7 +3,7 @@
 This is a checklist for releasing a new version of the extension.
 
 - Be on the next branch
-- Make sure to update all the versions in the corresponging files (`package.json`, `firefox/package.json`, `google-chrome/package.json`)
+- Make sure to update all the versions in the corresponging files (`package.json`, `firefox/manifest.json`, `google-chrome/manifest.json`)
 - `git commit -m "release version X.Y.Z"`
 - `git tag X.Y.Z`
 - `git push --tags origin next`
